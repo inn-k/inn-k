@@ -1,63 +1,71 @@
-# 👋 ¡Hola, bienvenid@ a mis repositorios!
+### Estudiante de Ciberdefensa | Futura Analista SOC (Blue Team)
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)
 ![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white)
 
 ---
 
-## 🌟 Sobre mí
+## Sobre mí
 
-Soy estudiante de la **Licenciatura en Ciberdefensa (FADENA)** y
-actualmente me estoy formando para desarrollar mi carrera como
-**Analista SOC** dentro del Blue Team.
+Soy estudiante de la **Licenciatura en Ciberdefensa** (Universidad de la
+Defensa Nacional, FADENA) y me estoy formando como **Analista SOC** dentro
+del Blue Team. Mi foco está en la práctica y en los fundamentos técnicos
+que sostienen la **detección y respuesta ante incidentes**.
 
-Mi enfoque está en adquirir experiencia práctica y profundizar en los
-fundamentos técnicos que sostienen la detección y respuesta ante
-incidentes.
+**Cómo me formo:**
 
-**Para fortalecer mis habilidades:** \
-• Trabajo en **laboratorios propios**, utilizando máquinas virtuales,
-entornos Linux y herramientas de análisis. \
-• Practico activamente en **Hack The Box** y **TryHackMe**. \
-• Formé parte del **Bootcamp Analista SOC Nivel 1 - Comunidad DOJO**, donde
-desarrollé ejercicios y simulaciones orientadas a entornos reales SOC. 
+-  Armo **laboratorios propios** con máquinas virtuales, entornos Linux y
+  herramientas de análisis.
+-  Practico de forma activa en **Hack The Box** y **TryHackMe**.
+-  Completé el **Bootcamp Analista SOC Nivel 1 (Comunidad DOJO)**, con
+  ejercicios y simulaciones orientadas a entornos SOC reales.
 
 ---
 
-## 🧠 Habilidades
+## Habilidades
 
-Me caracterizo por ser una persona **analítica, metódica y orientada a
-la mejora continua**.
+| Área | Qué hago |
+|---|---|
+| **SIEM** | Uso de **[Wazuh / Splunk / Elastic Security]**: ingesta de logs, creación de detecciones iniciales y dashboards |
+| **Monitoreo y análisis de alertas** | Triage de alertas, distinción entre falsos y verdaderos positivos, documentación de hallazgos |
+| **Análisis de red** | Captura y análisis de tráfico con Wireshark |
+| **Scripting** | Python para automatización de tareas |
+| **Sistemas** | Uso y administración de distribuciones Linux orientadas a seguridad |
+| **Fundamentos** | Vulnerabilidades, amenazas y principios de ciberseguridad |
+| **Seguridad ofensiva básica** | Para entender al atacante y mejorar la defensa (mentalidad Blue Team) |
 
-**Áreas que estudio y practico con frecuencia:** \
-• Seguridad ofensiva básica para fortalecer defensiva (Blue Team
-mindset). \
-• SIEM, detecciones iniciales y análisis de alertas. \
-• Tráfico de red y análisis con Wireshark. \
-• Scripting en Python y automatización. \
-• Gestión y uso de distribuciones Linux orientadas a seguridad. \
-• Vulnerabilidades, amenazas y fundamentos de ciberseguridad.
+Me defino como una persona **analítica, metódica y orientada a la mejora
+continua**.
 
----
-
-## 🎯 Objetivo
-
-Estoy buscando mi **primera experiencia en ciberseguridad o sistemas**,
-preferentemente en roles: \
-• SOC Analyst Trainee / Jr \
-• IT Support / Infraestructura (orientado a seguridad) \
-• Programas de pasantías o formaciones técnicas
-
-Mi objetivo es incorporarme a un equipo donde pueda **aprender, aportar
-y crecer**, siempre desde un enfoque responsable, curioso y comprometido
-con la seguridad.
+Me defino como una persona **analítica, metódica y orientada a la mejora
+continua**.
 
 ---
 
-## 📬 Contacto
+## Proyectos destacados
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ingrid-k)\
+- [Portfolio](https://inn-k.github.io/portfolio/)
+
+---
+
+## Qué estoy buscando
+
+Mi **primera experiencia profesional en ciberseguridad o sistemas**, en roles como:
+
+- SOC Analyst Trainee / Jr
+- IT Support / Infraestructura (con orientación a seguridad)
+- Pasantías o programas de formación técnica
+
+Quiero sumarme a un equipo donde pueda **aprender, aportar y crecer**, con
+un enfoque responsable, curioso y comprometido con la seguridad.
+
+---
+
+## Contacto
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ingrid-k)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ingridkaufmannok@gmail.com)
