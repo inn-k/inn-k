@@ -1,3 +1,5 @@
+# ¡Hola, soy Ingrid!
+
 ### Futura Analista SOC | Blue Team | Soporte Técnico
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge)
@@ -18,10 +20,10 @@ que sostienen la **detección y respuesta ante incidentes**.
 
 **Cómo me formo:**
 
--  Armo **laboratorios propios** con máquinas virtuales, entornos Linux y
+- Armo **laboratorios propios** con máquinas virtuales, entornos Linux y
   herramientas de análisis.
--  Practico de forma activa en **Hack The Box** y **TryHackMe**.
--  Completé el **Bootcamp Analista SOC Nivel 1 (Comunidad DOJO)**, con
+- Practico de forma activa en **Hack The Box** y **TryHackMe**.
+- Completé el **Bootcamp Analista SOC Nivel 1 (Comunidad DOJO)**, con
   ejercicios y simulaciones orientadas a entornos SOC reales.
 
 ---
@@ -43,9 +45,16 @@ continua**.
 
 ---
 
-## Proyectos destacados
+## Portafolio
+Reuní mis proyectos y laboratorios en un portafolio web, explicados de forma resumida:
 
-- [Portfolio](https://inn-k.github.io/portfolio/)
+- **Detección y monitoreo** con SIEM (Wazuh)
+- **Análisis de tráfico de red** con Wireshark
+- **Administración de Active Directory**
+- **Simulación de ataques con Metasploit** y análisis de las alertas generadas
+- **Automatización con Python**
+
+**[Visitar mi portafolio](https://inn-k.github.io/portfolio/)**
 
 ---
 
