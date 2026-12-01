@@ -46,7 +46,7 @@ continua**.
 ---
 
 ## Portafolio
-Reuní mis proyectos y laboratorios en un portafolio web, explicados de forma resumida:
+Reuní mis proyectos y laboratorios en un portafolio web:
 
 - **Detección y monitoreo** con SIEM (Wazuh)
 - **Análisis de tráfico de red** con Wireshark
