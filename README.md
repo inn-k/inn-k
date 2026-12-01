@@ -1,11 +1,11 @@
-### Estudiante de Ciberdefensa | Futura Analista SOC (Blue Team)
+### Futura Analista SOC | Blue Team | Soporte Técnico
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)
-![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
-![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge)
+![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge)
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge)
 
 ---
 
@@ -37,9 +37,6 @@ que sostienen la **detección y respuesta ante incidentes**.
 | **Sistemas** | Uso y administración de distribuciones Linux orientadas a seguridad |
 | **Fundamentos** | Vulnerabilidades, amenazas y principios de ciberseguridad |
 | **Seguridad ofensiva básica** | Para entender al atacante y mejorar la defensa (mentalidad Blue Team) |
-
-Me defino como una persona **analítica, metódica y orientada a la mejora
-continua**.
 
 Me defino como una persona **analítica, metódica y orientada a la mejora
 continua**.
