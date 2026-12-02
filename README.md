@@ -1,4 +1,4 @@
-# ¡Hola, soy Ingrid!
+# Hola, soy Ingrid. Este es mi repositorio.
 
 ### Futura Analista SOC | Blue Team | Soporte Técnico
 
@@ -73,5 +73,6 @@ un enfoque responsable, curioso y comprometido con la seguridad.
 
 ## Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ingrid-k)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ingridkaufmannok@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge)](https://github.com/inn-k)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ingrid-k/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge)](mailto:ingridkaufmannok@gmail.com)
